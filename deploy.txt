@@ -1,0 +1,15 @@
+===================================================================================
+
+g_app
+
+python3 -m venv g_app_venv
+
+source g_app_venv/bin/activate
+
+pip install -r requirements.txt
+
+python3 main.py
+
+http://localhost:5005/
+
+===================================================================================

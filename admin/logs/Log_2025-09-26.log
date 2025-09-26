@@ -1,0 +1,15 @@
+[2025-09-26 09:11:58,000] INFO - admin.models.AuthModel: Success in AuthModel initialization.
+[2025-09-26 09:11:58,030] INFO - admin.models.AuthModel: Connected to MySQL database (db_mysql_engine).
+[2025-09-26 09:11:58,030] INFO - admin.controllers.AuthController: Success in AuthController initialization.
+[2025-09-26 09:11:58,768] INFO - admin.models.AuthModel: Success in AuthModel initialization.
+[2025-09-26 09:11:58,787] INFO - admin.models.AuthModel: Connected to MySQL database (db_mysql_engine).
+[2025-09-26 09:11:58,787] INFO - admin.controllers.AuthController: Success in AuthController initialization.
+[2025-09-26 09:11:58,827] INFO - admin.models.AuthModel: Success in AuthModel initialization.
+[2025-09-26 09:11:58,828] INFO - admin.models.AuthModel: Connected to MySQL database (db_mysql_engine).
+[2025-09-26 09:11:58,828] INFO - admin.controllers.AuthController: Success in AuthController initialization.
+[2025-09-26 09:14:34,098] INFO - admin.models.AuthModel: Success in AuthModel initialization.
+[2025-09-26 09:14:34,112] INFO - admin.models.AuthModel: Connected to MySQL database (db_mysql_engine).
+[2025-09-26 09:14:34,112] INFO - admin.controllers.AuthController: Success in AuthController initialization.
+[2025-09-26 09:14:34,142] INFO - admin.models.AuthModel: Success in AuthModel initialization.
+[2025-09-26 09:14:34,142] INFO - admin.models.AuthModel: Connected to MySQL database (db_mysql_engine).
+[2025-09-26 09:14:34,142] INFO - admin.controllers.AuthController: Success in AuthController initialization.
